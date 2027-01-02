@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Piyano Düşüyor</title></head>
+<body style="background:#2b1140;color:#f3ead7;font:600 18px system-ui,sans-serif;text-align:center;padding:40px">
+<p>Sayfa bulunamadı. <a id="start" style="color:#dba843" href="./">Başlangıca git</a></p>
+<script>
+// This page can be served at any depth: on github.io the first part of the path is the project.
+var first = location.pathname.split("/")[1];
+var start = /\.github\.io$/.test(location.hostname) && first ? "/" + first + "/" : "/";
+document.getElementById("start").href = start;
+if (location.pathname !== start) location.replace(start);
+</script>
+</body>
+</html>
